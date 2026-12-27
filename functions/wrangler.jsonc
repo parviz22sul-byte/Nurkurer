@@ -1,0 +1,13 @@
+// Cloudflare Worker: Telegram-бот кодов, приватность, прокси синхронизации.
+// Локальный запуск:  wrangler dev
+// Деплой:            wrangler deploy
+// Секрет:            wrangler secret put TELEGRAM_BOT_TOKEN
+{
+  "name": "nur-dostavka-backend",
+  "main": "index.ts",
+  "compatibility_date": "2026-11-01",
+  "durable_objects": {
+    "bindings": [{ "name": "DO", "class_name": "VerificationDO" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["VerificationDO"] }]
+}

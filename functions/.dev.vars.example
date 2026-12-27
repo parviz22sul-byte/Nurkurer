@@ -1,0 +1,2 @@
+# Скопируйте в .dev.vars и вставьте токен бота (@BotFather)
+TELEGRAM_BOT_TOKEN=

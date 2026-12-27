@@ -1,8 +1,10 @@
-node_modules
+node_modules/
 .env
-.expo
-.rork
-
-# Cloudflare Functions
-functions/node_modules
-!functions/package.json
+.dev.vars
+.rork/
+build/
+.gradle/
+local.properties
+*.apk
+*.aab
+__pycache__/
