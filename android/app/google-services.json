@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "750639057578",
+    "project_id": "nur-dostavka",
+    "storage_bucket": "nur-dostavka.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750639057578:android:e965db4ffc07d9dbb25ed3",
+        "android_client_info": {
+          "package_name": "com.rork.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClRY50HoS4yz-YI-vOHZrfayZme4wGszk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750639057578:android:16e2eae1ee2ff78cb25ed3",
+        "android_client_info": {
+          "package_name": "tj.nurdostavka.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClRY50HoS4yz-YI-vOHZrfayZme4wGszk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
